@@ -1,0 +1,6 @@
+{
+  "name": "Baby Math Adventure – Learn & Play",
+  "description": "A cheerful, interactive preschool math learning game with 12 playable mini-games, voice guidance, number tracing, rewards, and age-based levels for children aged 2 to 6.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
